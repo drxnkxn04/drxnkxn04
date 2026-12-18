@@ -1,38 +1,44 @@
-![Ivan Drynkin's GitHub profile banner](assets/banner-kawaii.png)
+![Баннер профиля Ivan Drynkin](assets/banner-kawaii.png)
 
-## Master's student at VSTU
+## Образование
 
-I study at **Volgograd State Technical University (VSTU)**.
+**Волгоградский государственный технический университет (ВолгГТУ):**
 
-**Master's program:** Artificial Intelligence for Cyber-Physical Systems Design  
-**Department:** Computer-Aided Design and Search Engineering  
-**Bachelor's degree:** Computer Science and Computer Engineering
+**Магистратура:** Искусственный интеллект в проектировании киберфизических систем (2026–2028)<br>
+**Кафедра:** Системы автоматизированного проектирования и поискового конструирования<br>
+**Бакалавриат:** Информатика и вычислительная техника (2022–2026)
 
-## Bachelor's thesis
+## Бакалаврская дипломная работа
 
-**[KPI Management Platform](https://github.com/drxnkxn04/vkrrepa)** — a web platform for managing and approving employee KPIs.
+**[KPI Management Platform](https://github.com/drxnkxn04/vkrrepa)** — веб-платформа для управления и согласования KPI сотрудников.
 
-- Role-based dashboards and an approval workflow
-- PDF and Excel reports
-- Notifications and audit logs
-- Crossref integration
+- дашборды с ролевым доступом и процесс согласования;
+- отчёты в PDF и Excel;
+- уведомления и журнал аудита;
+- интеграция с Crossref.
 
-**Stack:** Python · Django · DRF · Vue 3 · PostgreSQL · Redis · Celery
+**Стек:** Python · Django · DRF · Vue 3 · PostgreSQL · Redis · Celery
 
-## Selected project
+## CPS Monitor
 
-**[Poster dApp](https://github.com/drxnkxn04/poster-dapp)** — a Web3 dating app concept I started in my second year of university.
+**[CPS Monitor](https://github.com/drxnkxn04/cps-monitor)** — мой проект для мониторинга киберфизических систем: симулирует датчики температуры, давления и вибрации, показывает измерения в реальном времени и формирует тревоги при выходе за заданные пороги.
 
-The current prototype lets users publish posts using a smart contract on Sepolia.
+- FastAPI, SQLite, WebSocket и история измерений;
+- Vue 3-дашборд с редактируемыми порогами;
+- автоочистка старых измерений, тесты, Docker Compose и CI.
 
-**Stack:** Solidity · Hardhat · Next.js · TypeScript · MetaMask
+**Стек:** Python · FastAPI · SQLite · Vue 3 · WebSocket · Docker
 
-## Master's coursework
+## Учебный проект
 
-- [PTLab1-v4](https://github.com/drxnkxn04/PTLab1-v4): Python, pytest, GitHub Actions
-- [PTLab2-v4](https://github.com/drxnkxn04/PTLab2-v4) and [lab3](https://github.com/drxnkxn04/lab3): Django, databases and testing
-- [RAWG Analytics](https://github.com/drxnkxn04/rawg-sobd-lab1-drynkin): PySpark, Apache Iceberg, data analysis
+**[Poster dApp](https://github.com/drxnkxn04/poster-dapp)** — концепция Web3-приложения для знакомств, которую я начал на втором курсе университета.
 
-## Tech stack
+Текущий прототип позволяет публиковать посты через смарт-контракт в Sepolia.
 
-Python · Django · DRF · Vue 3 · PostgreSQL · PySpark · Solidity
+**Стек:** Solidity · Hardhat · Next.js · TypeScript · MetaMask
+
+## Лабораторные работы в магистратуре (дополняются)
+
+- [PTLab1-v4](https://github.com/drxnkxn04/PTLab1-v4): Python, pytest, GitHub Actions;
+- [PTLab2-v4](https://github.com/drxnkxn04/PTLab2-v4) и [lab3](https://github.com/drxnkxn04/lab3): Django, базы данных и тестирование;
+- [RAWG Analytics](https://github.com/drxnkxn04/rawg-sobd-lab1-drynkin): PySpark, Apache Iceberg и анализ данных.
